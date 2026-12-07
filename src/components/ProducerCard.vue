@@ -33,6 +33,7 @@ const props = defineProps<{
   }
 
   img {
+    display: block; /* 消除行内图片基线下方的字体空隙，保证卡片严格 3:4 */
     width: 100%;
     aspect-ratio: 3 / 4;
     object-fit: cover;
@@ -78,14 +79,14 @@ const props = defineProps<{
       height: 0.1rem;
       margin-left: 0.2rem;
       clip-path: polygon(0 100%, 50% 0, 100% 100%);
-      background-color: var(--surface);
+      background-color: #ffffff;
     }
     .producer_word {
       box-sizing: border-box;
       width: 100%;
       margin-top: -1px;
       color: var(--text-on-surface);
-      background-color: var(--surface);
+      background-color: #ffffff;
       border-radius: 0.1rem;
       font-size: 0.16rem;
       padding: 0.1rem;

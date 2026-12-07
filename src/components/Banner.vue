@@ -22,6 +22,7 @@
 const prefix = import.meta.env.BASE_URL
 const banners = [
   'banners/banner_f104.webp',
+  'banners/banner_yyslz.webp',
   'banners/banner_sszt.webp',
   'banners/banner_yqwg.webp',
   'banners/banner_bxk.webp',

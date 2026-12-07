@@ -98,7 +98,7 @@ const props = defineProps<{
       box-sizing: border-box;
       width: 100%;
       color: var(--text-on-surface);
-      background-color: var(--surface);
+      background-color: #ffffff;
       border-radius: 0.1rem;
       font-size: 0.16rem;
       padding: 0.1rem;
@@ -110,7 +110,7 @@ const props = defineProps<{
       margin-top: -1px;
       margin-left: 0.2rem;
       clip-path: polygon(0 0, 50% 100%, 100% 0);
-      background-color: var(--surface);
+      background-color: #ffffff;
     }
   }
 }
